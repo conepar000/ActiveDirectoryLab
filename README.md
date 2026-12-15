@@ -35,8 +35,8 @@ Configure DHCP for our Domain Controller. This server need to have static IP, DH
 <img src="https://i.imgur.com/GvyHNMm.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Now go setup the Windows 11 Enterprise VM. Run through the setup and add to domain:  <br/>
-<img src="https://i.imgur.com/cdFHBiU.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+This will be what our networking set up will look like:  <br/>
+<img src="https://i.imgur.com/gH3iV3e.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Wait for process to complete (may take some time):  <br/>
